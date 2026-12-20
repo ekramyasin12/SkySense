@@ -1,16 +1,51 @@
-# React + Vite
+SkySense — Weather Intelligence
+Understand the sky. Plan your day.
+A responsive weather application built with React, providing real-time weather information and hourly forecasts for locations worldwide.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+✨ Features
+🌍 Global City Search — Search for weather information by city.
+🌡️ Current Weather — View temperature and feels-like conditions.
+💧 Weather Details — Check humidity, wind speed, and UV index.
+🕒 Hourly Forecast — Explore upcoming weather conditions for six hours.
+🔄 Temperature Conversion — Switch between Celsius and Fahrenheit.
+📍 Geolocation — Get weather information based on your current location.
+💡 Weather Insights — Receive simple recommendations based on weather conditions.
+📱 Responsive Design — Optimized for desktop and mobile devices.
+🛠️ Technologies Used
 
-Currently, two official plugins are available:
+🚀 Getting Started
+Prerequisites
+Node.js
+npm
+Git
+Installation
+1. Clone the repository
+git clone YOUR_REPOSITORY_URL
+2. Navigate to the project directory
+cd skysense
+3. Install dependencies
+npm install
+4. Start the development server
+npm run dev
+Open the local URL provided in your terminal.
+🌐 API Integration
+SkySense uses the Open-Meteo API (https://open-meteo.com/) to retrieve weather and forecast information.
+Weather data: Open-Meteo
+Geocoding: Open-Meteo Geocoding API
+Authentication: No API key required
+📚 What I Learned
+Through developing SkySense, I gained practical experience with:
+Building interactive interfaces using React.
+Managing component state with React Hooks.
+Fetching and displaying external API data.
+Handling asynchronous operations and errors.
+Integrating browser geolocation.
+Creating responsive web layouts.
+Using Git and GitHub for version control.
+👩‍💻 Author
+Ekram Yasin
+Software Engineering Student | Aspiring Full-Stack Developer
+GitHub: @bintyaso12 (https://github.com/bintyaso12)
+LinkedIn: Ekram Yasin (https://linkedin.com/in/ekram-yasin-82862a454)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+SkySense — Understand the sky. Plan your day.
